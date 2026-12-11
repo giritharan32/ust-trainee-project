@@ -1,4 +1,4 @@
-"""UST Trainee Project."""
+"""UST Trainee Project -- production-ready CLI."""
 
 
 def greet():
