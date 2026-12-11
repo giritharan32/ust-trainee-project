@@ -13,6 +13,9 @@ def get_batch_info():
         "start_date": "December 2026"
     }
 
+def build_summary(trainees):
+    return f"Trainee Summary: {len(trainees)} trainees"
+
 
 if __name__ == "__main__":
     greet()
