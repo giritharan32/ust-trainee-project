@@ -6,3 +6,5 @@ This project is created for UST Python Full-Stack training.
 - Python
 - Git
 - GitHub
+
+Learning Git stash and stash pop.
